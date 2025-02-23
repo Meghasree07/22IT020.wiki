@@ -26,7 +26,7 @@
 ![image](https://github.com/user-attachments/assets/f3a500b8-9cc2-46eb-a357-d646f4da6440)
 
 # 10 Git commit
-
+--git commit -m "message"
 ![image](https://github.com/user-attachments/assets/4aa63d16-b53e-4708-9e02-1b9d03a97d59)
 
 # 11 git log
@@ -35,4 +35,5 @@
 ![image](https://github.com/user-attachments/assets/3d4ec064-54a1-43f2-b24b-87d011bc7b41)
 
  
+# 12 create remote repository that is loading the file in that folder to the git
 
