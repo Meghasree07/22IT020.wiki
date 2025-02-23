@@ -37,3 +37,5 @@
  
 # 12 create remote repository that is loading the file in that folder to the git
 
+![image](https://github.com/user-attachments/assets/eb9743f1-01ec-4332-a507-58c3e749862c)
+
