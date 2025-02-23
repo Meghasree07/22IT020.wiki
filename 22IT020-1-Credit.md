@@ -10,5 +10,11 @@
 
 4 Created a Docker Hub account
 
+5 Converting normal directory into git directory
+
 ![image](https://github.com/user-attachments/assets/d50d8c40-ba71-42f3-8ef3-04c125f60d7b)
+
+6 create a txt file inside the folder and enter basic details
+
+![image](https://github.com/user-attachments/assets/11b9732f-1152-49ac-afba-7e9c8af581a4)
 
