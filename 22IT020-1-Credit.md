@@ -18,3 +18,6 @@
 
 ![image](https://github.com/user-attachments/assets/11b9732f-1152-49ac-afba-7e9c8af581a4)
 
+7 Use Add command for the txt file
+ 
+
