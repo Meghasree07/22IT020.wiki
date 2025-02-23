@@ -29,5 +29,9 @@
 
 ![image](https://github.com/user-attachments/assets/4aa63d16-b53e-4708-9e02-1b9d03a97d59)
 
+# 11 git log
+
+![image](https://github.com/user-attachments/assets/3d4ec064-54a1-43f2-b24b-87d011bc7b41)
+
  
 
