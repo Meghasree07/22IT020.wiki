@@ -18,5 +18,12 @@
 
 ![image](https://github.com/user-attachments/assets/bacc66e2-4661-42c7-8d6f-a7b2bfb019ba)
 
+# 6) docker pull hello-world
+
+![image](https://github.com/user-attachments/assets/6bfc07a3-7fbe-4188-9ef6-cc763f94a5af)
+
+# 7) display hello-world 
+
+![image](https://github.com/user-attachments/assets/b2fe1390-da1b-420c-aa16-cf2e438e47a5)
 
 
