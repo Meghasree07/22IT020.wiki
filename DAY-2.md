@@ -33,8 +33,13 @@ docker rmi nginx -----> rmi- remove image
 ![image](https://github.com/user-attachments/assets/d7d76f2a-e91a-4063-a6f7-430b1226773d)
 
 # 9) run hello world
+![image](https://github.com/user-attachments/assets/3695adee-74e2-46be-8f24-fde627186fbe)
+
 
 ![image](https://github.com/user-attachments/assets/27e3d0d2-4de2-4652-9722-dd49af34755a)
-![Uploading image.png…]()
+
+# docker desktop showing that hello world running
+
+![image](https://github.com/user-attachments/assets/23443830-e459-4178-8783-583fe8209af6)
 
 
