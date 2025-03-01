@@ -70,4 +70,7 @@ docker rmi nginx -----> rmi- remove image
 
 ![image](https://github.com/user-attachments/assets/04b0df79-70a8-4af9-ad5b-6659f31cdae0)
 
+# 16) docker ps -a ( ## to display all the container)
+
+![image](https://github.com/user-attachments/assets/bfb18b47-60af-4f37-9735-f28e0bac3eb2)
 
