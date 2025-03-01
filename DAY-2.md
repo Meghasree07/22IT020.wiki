@@ -14,6 +14,9 @@
 
 ![image](https://github.com/user-attachments/assets/bb953793-8d8a-4637-a71f-4241a454a1bc)
 
+# 5) display the pulled image
+
+![image](https://github.com/user-attachments/assets/bacc66e2-4661-42c7-8d6f-a7b2bfb019ba)
 
 
 
