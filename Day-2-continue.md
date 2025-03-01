@@ -11,3 +11,8 @@
 # 3) create a hello-world.py file in vs code
 ![image](https://github.com/user-attachments/assets/be28614e-49e8-46ec-bd1f-9e2a604d841c)
 
+# 4) pip install flask---flask is for web page creation in python
+
+## run the command ---python hello-world.py
+
+![image](https://github.com/user-attachments/assets/712f4652-5518-4d97-99e8-dc1bd80d58a3)
