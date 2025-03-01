@@ -42,7 +42,7 @@ docker rmi nginx -----> rmi- remove image
 
 ![image](https://github.com/user-attachments/assets/23443830-e459-4178-8783-583fe8209af6)
 
-# 10) docker container ls
+# 10) docker container ls ------>ls-list
 #     docker ps
 #     docker ps -a
 
@@ -51,3 +51,23 @@ docker rmi nginx -----> rmi- remove image
 # 11) delete docker container
 
 ![image](https://github.com/user-attachments/assets/f04d57f5-015a-4716-a2e8-1f25d9190449)
+
+# 12) create new docker image --  docker/getting-started
+
+![image](https://github.com/user-attachments/assets/936f5fa0-28fe-435a-b3b2-f50f80d9df03)
+
+# 13) show images
+
+![image](https://github.com/user-attachments/assets/e7893b8d-80ec-49b5-8b12-3a222dd8271c)
+
+# 14) run docker/getting-started  ---> running in fore-ground
+
+![image](https://github.com/user-attachments/assets/c1a20552-598e-4ea0-a406-b1f5ec9ee6a4)
+
+# 15) docker run -d docker/getting-started  ---->run in background
+
+# ----container id is shown-------
+
+![image](https://github.com/user-attachments/assets/04b0df79-70a8-4af9-ad5b-6659f31cdae0)
+
+
