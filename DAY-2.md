@@ -47,3 +47,7 @@ docker rmi nginx -----> rmi- remove image
 #     docker ps -a
 
 ![image](https://github.com/user-attachments/assets/6eeb1fa9-8234-4231-8414-eee4cec588f8)
+
+# 11) delete docker container
+
+![image](https://github.com/user-attachments/assets/f04d57f5-015a-4716-a2e8-1f25d9190449)
