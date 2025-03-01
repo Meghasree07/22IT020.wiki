@@ -16,3 +16,7 @@
 ## run the command ---python hello-world.py
 
 ![image](https://github.com/user-attachments/assets/712f4652-5518-4d97-99e8-dc1bd80d58a3)
+
+# 5) running in browser
+
+![image](https://github.com/user-attachments/assets/07b6dcf2-7b67-41af-8c3e-a9f84b146217)
