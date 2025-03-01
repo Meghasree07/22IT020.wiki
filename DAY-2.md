@@ -30,6 +30,11 @@
 
 docker rmi nginx -----> rmi- remove image
 
+![image](https://github.com/user-attachments/assets/d7d76f2a-e91a-4063-a6f7-430b1226773d)
+
+# 9) run hello world
+
+![image](https://github.com/user-attachments/assets/27e3d0d2-4de2-4652-9722-dd49af34755a)
 ![Uploading image.png…]()
 
 
