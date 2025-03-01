@@ -84,4 +84,9 @@ docker rmi nginx -----> rmi- remove image
 
 ## docker run -d -p 20:80 docker/getting-started
 
-![image](https://github.com/user-attachments/assets/eb3d8254-1a6a-416a-beae-81516a71e283)
+![image](https://github.com/user-attachments/assets/08d199dd-577d-4a25-8c3e-9ac172e0bd7f)
+
+### check the port in browser , localhost:40
+
+![image](https://github.com/user-attachments/assets/ff5d1587-12fb-4daf-b87c-fc466733932c)
+
