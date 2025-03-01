@@ -6,3 +6,10 @@
 
 ![image](https://github.com/user-attachments/assets/d44d5cf6-4e8f-4132-b8f9-a8723098200b)
 
+#3) check if docker images exist
+
+![image](https://github.com/user-attachments/assets/6a272b97-5ec5-4e85-b31a-8e63e9988086)
+
+
+
+
