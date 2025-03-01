@@ -74,3 +74,14 @@ docker rmi nginx -----> rmi- remove image
 
 ![image](https://github.com/user-attachments/assets/bfb18b47-60af-4f37-9735-f28e0bac3eb2)
 
+# 17) check the port number
+
+## ----currently running in 80/tcp--------
+
+![image](https://github.com/user-attachments/assets/82e86a4c-8be5-4351-a892-590e447d4e26)
+
+# 18) changing the port number from 80 to come thing
+
+## docker run -d -p 20:80 docker/getting-started
+
+![image](https://github.com/user-attachments/assets/eb3d8254-1a6a-416a-beae-81516a71e283)
