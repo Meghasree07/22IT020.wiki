@@ -7,3 +7,7 @@
 
 ### docker logout
 ![image](https://github.com/user-attachments/assets/0e7b6d61-54d4-4d1b-9d43-97de91c6c74d)
+
+# 3) create a hello-world.py file in vs code
+![image](https://github.com/user-attachments/assets/be28614e-49e8-46ec-bd1f-9e2a604d841c)
+
