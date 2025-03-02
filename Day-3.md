@@ -1,0 +1,13 @@
+# 1) start the docker desktop
+
+# 2)create docker file without any extension
+### create the file in the same folder of hello-world.py
+### code
+
+![image](https://github.com/user-attachments/assets/51f66bef-1ce1-4f8f-8875-269597a40b16)
+# 3) pull it to docker
+## open the folder in terminal
+### command----> docker build -t **meghasreek25**/22it020-docker .
+meghasreek25---> user name of docker
+
+![image](https://github.com/user-attachments/assets/04c5cd50-c125-4c76-a927-a0d11d6942d2)
