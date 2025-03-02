@@ -22,7 +22,7 @@ meghasreek25---> user name of docker
 ![image](https://github.com/user-attachments/assets/c6f25ff9-92c5-41ab-b563-095da354ff1f)
 
 # DOCKER COMPOSE
-###command---- docker compose up---------
+### command---- docker compose up---------
 
 ![image](https://github.com/user-attachments/assets/c7b8a2f8-ffdf-4b07-aeaf-b413d699aae4)
 
