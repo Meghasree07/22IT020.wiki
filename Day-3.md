@@ -34,5 +34,5 @@ meghasreek25---> user name of docker
 ![image](https://github.com/user-attachments/assets/8c0dff59-1502-420a-86b4-89143ac92709),     
 ![image](https://github.com/user-attachments/assets/5c858195-5927-42ac-be1c-0c9cd6f84de8)
 
-## nee images are pulled ---displayed in docker desktop----
+## new images are pulled ---displayed in docker desktop----
 ![image](https://github.com/user-attachments/assets/30d07eff-0bc9-4bd6-a4d4-de2425c6c036)
