@@ -20,3 +20,7 @@
 # 5) running in browser
 
 ![image](https://github.com/user-attachments/assets/07b6dcf2-7b67-41af-8c3e-a9f84b146217)
+
+# 6) redirecting to getdetails
+
+![image](https://github.com/user-attachments/assets/452be0c5-0fc9-4ab9-9506-c7517d76b907)
