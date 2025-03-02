@@ -11,3 +11,7 @@
 meghasreek25---> user name of docker
 
 ![image](https://github.com/user-attachments/assets/04c5cd50-c125-4c76-a927-a0d11d6942d2)
+
+# 4)push the image to docker
+### docker push img_name
+![image](https://github.com/user-attachments/assets/ab4c2d63-cc31-4754-9f51-d5148d7d9810)
