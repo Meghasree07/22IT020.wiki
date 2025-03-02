@@ -15,3 +15,8 @@ meghasreek25---> user name of docker
 # 4)push the image to docker
 ### docker push img_name
 ![image](https://github.com/user-attachments/assets/ab4c2d63-cc31-4754-9f51-d5148d7d9810)
+
+# 5) to see the image of others
+## ---compose.yml------file
+
+![image](https://github.com/user-attachments/assets/c6f25ff9-92c5-41ab-b563-095da354ff1f)
