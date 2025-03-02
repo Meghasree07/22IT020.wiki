@@ -25,3 +25,12 @@ meghasreek25---> user name of docker
 ###command---- docker compose up---------
 
 ![image](https://github.com/user-attachments/assets/c7b8a2f8-ffdf-4b07-aeaf-b413d699aae4)
+
+# 6) Run to see it in browser port
+
+![image](https://github.com/user-attachments/assets/f353c842-3cf6-47bd-b2ac-e8fcb6f45b03)
+
+# 7) open browser
+![image](https://github.com/user-attachments/assets/8c0dff59-1502-420a-86b4-89143ac92709),     
+![image](https://github.com/user-attachments/assets/5c858195-5927-42ac-be1c-0c9cd6f84de8)
+
