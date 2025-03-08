@@ -22,4 +22,5 @@ my job
  ## step 4
 ### search in browser: docker login action github
 
+![image](https://github.com/user-attachments/assets/8fc0af1b-07e8-4582-a41a-b73a69e17907)
 
