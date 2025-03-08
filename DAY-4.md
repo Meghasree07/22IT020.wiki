@@ -7,7 +7,7 @@
 ![image](https://github.com/user-attachments/assets/491ce10f-ae1c-4cb8-9a27-e32330eb706d)
 
  ## step 2
------create a file in git/workflows/new file-----
+-----create a file in .github/workflows/new file-----
 
 ### file name: docker-pipe-line.yml
 
@@ -18,4 +18,8 @@ docker job
 
 my job
 ![image](https://github.com/user-attachments/assets/8af881fb-7dfa-4de4-9b6f-5c272b175c8e)
+
+ ## step 4
+### search in browser: docker login action github
+
 
